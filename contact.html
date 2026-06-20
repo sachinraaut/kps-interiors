@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact KPS Interiors | Book a Free Interior Consultation in Pune</title>
+  <meta name="description" content="Get in touch with KPS Interiors in Pune. Book a free consultation for your home or commercial interior project. Call, email or send us your project details." />
+  <meta property="og:title" content="Contact KPS Interiors | Pune" />
+  <meta property="og:description" content="Book a free interior design consultation in Pune. Call, email or fill out our project form." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a href="index.html" class="brand"><b>KPS</b><span>.</span> Interiors</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navlinks">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navlinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="contact.html" class="btn btn--gold">Free Consultation</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="page-hero__bg">
+        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1920&q=80" alt="Modern consultation space with warm interior styling" loading="eager" />
+      </div>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span>Contact</nav>
+        <h1>Let's Talk About <em>Your Space</em></h1>
+        <p>Tell us a little about your project and we'll get back to you within one business day to arrange your free consultation.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section">
+      <div class="container">
+        <div class="contact-layout">
+          <!-- Info -->
+          <aside class="contact-info-card reveal">
+            <h3>Contact Information</h3>
+            <p>Reach us directly, or send your details through the form and we'll come to you.</p>
+
+            <div class="contact-detail">
+              <div class="contact-detail__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div><div class="lbl">Studio</div><div class="val">3rd Floor, FC Road, Shivajinagar,<br/>Pune, Maharashtra 411005</div></div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.4-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></svg></div>
+              <div><div class="lbl">Phone</div><div class="val"><a href="tel:+919000000000" style="color:inherit;">+91 90000 00000</a></div></div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg></div>
+              <div><div class="lbl">Email</div><div class="val"><a href="mailto:hello@kpsinteriors.in" style="color:inherit;">hello@kpsinteriors.in</a></div></div>
+            </div>
+
+            <div class="contact-hours">
+              <div class="row"><span>Monday – Saturday</span><span>10:00 – 19:00</span></div>
+              <div class="row"><span>Sunday</span><span>By appointment</span></div>
+            </div>
+          </aside>
+
+          <!-- Form -->
+          <div class="form-card reveal" data-delay="1">
+            <div class="form-success" role="status">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="16 9 11 14 8 11"/></svg>
+              <span>Thank you — your request has been received. We'll be in touch within one business day.</span>
+            </div>
+            <form id="contactForm" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="fullName">Full Name <span class="req">*</span></label>
+                  <input type="text" id="fullName" name="fullName" placeholder="Your name" required autocomplete="name" />
+                  <span class="error-msg"></span>
+                </div>
+                <div class="field">
+                  <label for="phone">Phone Number <span class="req">*</span></label>
+                  <input type="tel" id="phone" name="phone" placeholder="+91 90000 00000" required autocomplete="tel" />
+                  <span class="error-msg"></span>
+                </div>
+                <div class="field">
+                  <label for="email">Email Address <span class="req">*</span></label>
+                  <input type="email" id="email" name="email" placeholder="you@email.com" required autocomplete="email" />
+                  <span class="error-msg"></span>
+                </div>
+                <div class="field">
+                  <label for="propertyType">Property Type <span class="req">*</span></label>
+                  <select id="propertyType" name="propertyType" required>
+                    <option value="" disabled selected>Select one</option>
+                    <option>Apartment / Flat</option>
+                    <option>Independent House / Villa</option>
+                    <option>Office</option>
+                    <option>Retail / Showroom</option>
+                    <option>Restaurant / Cafe</option>
+                    <option>Clinic</option>
+                    <option>Other</option>
+                  </select>
+                  <span class="error-msg"></span>
+                </div>
+                <div class="field">
+                  <label for="service">Service Required <span class="req">*</span></label>
+                  <select id="service" name="service" required>
+                    <option value="" disabled selected>Select one</option>
+                    <option>Full Home Interior</option>
+                    <option>Modular Kitchen</option>
+                    <option>Living Room Design</option>
+                    <option>Bedroom Design</option>
+                    <option>Office Interior</option>
+                    <option>Commercial Interior</option>
+                    <option>Renovation & Remodeling</option>
+                    <option>Custom Furniture</option>
+                  </select>
+                  <span class="error-msg"></span>
+                </div>
+                <div class="field">
+                  <label for="budget">Budget Range <span class="req">*</span></label>
+                  <select id="budget" name="budget" required>
+                    <option value="" disabled selected>Select one</option>
+                    <option>Under ₹5 Lakh</option>
+                    <option>₹5 – 10 Lakh</option>
+                    <option>₹10 – 20 Lakh</option>
+                    <option>₹20 – 40 Lakh</option>
+                    <option>Above ₹40 Lakh</option>
+                  </select>
+                  <span class="error-msg"></span>
+                </div>
+                <div class="field field--full">
+                  <label for="message">Message <span class="req">*</span></label>
+                  <textarea id="message" name="message" placeholder="Tell us about your space, timeline and what you have in mind..." required></textarea>
+                  <span class="error-msg"></span>
+                </div>
+              </div>
+              <button type="submit" class="btn btn--gold">Send Request
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+              <p class="form-note">We respect your privacy. Your details are never shared with third parties.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP -->
+    <section class="section--tight" style="padding-top:0;">
+      <div class="container">
+        <div class="section-head reveal" style="margin-bottom:1.5rem;">
+          <span class="eyebrow">Find Us</span>
+          <h2>Visit our Pune studio</h2>
+        </div>
+        <div class="map-wrap reveal">
+          <iframe
+            title="KPS Interiors location on map — Shivajinagar, Pune"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=73.83%2C18.51%2C73.86%2C18.54&layer=mapnik&marker=18.5286%2C73.8430"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--gray">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow">Good to Know</span>
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false"><span>Is the first consultation really free?</span><span class="faq-q__icon"></span></button>
+            <div class="faq-a"><div class="faq-a__inner">Yes. The initial consultation — where we understand your needs, walk your space and discuss budget — is completely free and carries no obligation to proceed.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false"><span>How long does a typical project take?</span><span class="faq-q__icon"></span></button>
+            <div class="faq-a"><div class="faq-a__inner">Timelines depend on scope, but most full home interiors are completed in 45–75 days from design sign-off. We commit to a clear schedule upfront and give you weekly progress updates throughout.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false"><span>Do you handle both design and execution?</span><span class="faq-q__icon"></span></button>
+            <div class="faq-a"><div class="faq-a__inner">We do. KPS Interiors is end-to-end — design, 3D visualisation, material selection, civil work, carpentry and final styling are all managed in-house by one accountable team.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false"><span>How is pricing structured?</span><span class="faq-q__icon"></span></button>
+            <div class="faq-a"><div class="faq-a__inner">You receive a detailed, itemised quote before any work begins. Pricing is transparent with no hidden charges, and you approve every cost in advance.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false"><span>Do you work on commercial as well as residential spaces?</span><span class="faq-q__icon"></span></button>
+            <div class="faq-a"><div class="faq-a__inner">Yes — alongside homes, we design and deliver offices, retail stores, cafes, restaurants, clinics and showrooms across Pune.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false"><span>Which areas of Pune do you cover?</span><span class="faq-q__icon"></span></button>
+            <div class="faq-a"><div class="faq-a__inner">We work across all of Pune and the surrounding areas, including Baner, Kothrud, Wakad, Hinjewadi, Viman Nagar, Magarpatta and beyond.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand"><b>KPS</b><span>.</span> Interiors</div>
+          <p>A Pune-based interior design studio delivering end-to-end residential and commercial interiors. Six years, 750+ projects, one accountable team — design to delivery under one roof.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05A4.16 4.16 0 0 1 16.5 9c4 0 4.5 2.6 4.5 6v6h-4v-5.3c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+            <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.5 2.1-.8 3.3-.2 1 .5 1.8 1.5 1.8 1.8 0 3-2.3 3-5 0-2-1.4-3.6-4-3.6a4.6 4.6 0 0 0-4.8 4.6c0 .9.3 1.5.7 2 .1.2.1.3 0 .5l-.3 1c0 .3-.2.4-.5.2-1.3-.5-1.9-2-1.9-3.6 0-2.7 2.3-5.9 6.8-5.9 3.6 0 6 2.6 6 5.4 0 3.7-2 6.4-5 6.4-1 0-2-.5-2.3-1.2l-.6 2.4c-.2.8-.7 1.8-1.1 2.5A10 10 0 1 0 12 2z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Home Interiors</a></li>
+            <li><a href="services.html">Modular Kitchen</a></li>
+            <li><a href="services.html">Office Interiors</a></li>
+            <li><a href="services.html">Renovation</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Get In Touch</h4>
+          <ul class="footer-contact">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>FC Road, Shivajinagar,<br/>Pune, Maharashtra 411005</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.4-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+919000000000">+91 90000 00000</a></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg><a href="mailto:hello@kpsinteriors.in">hello@kpsinteriors.in</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> KPS Interiors. All rights reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
